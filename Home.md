@@ -1,3 +1,4 @@
 Welcome to the mobility-from-poverty wiki!
 
-The update tracker file is here. [UMF_update_tracker.xlsx](https://github.com/user-attachments/files/16431585/UMF_update_tracker.xlsx) This tracks upcoming data releases and subgroup/methodological updates. Shows update planned dates and assigned metric leads.
+The data team tracks forthcoming updates to the data here: https://urbanorg.box.com/s/iepap8mftef38n0hwjg21qoy4xaiby1u 
+This tracks upcoming data releases and subgroup/methodological updates. Shows update planned dates and assigned metric leads.
