@@ -1,7 +1,7 @@
 **Welcome to the mobility-from-poverty wiki!**
 
 **This wiki provides resources and instructions for metric leads and technical reviewers on the mobility from poverty data project.**
-
+See the menu to the right to navigate to different topics. 
 
 ## Update Tracker
 
