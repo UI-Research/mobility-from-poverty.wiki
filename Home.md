@@ -5,7 +5,7 @@ See the menu to the right to navigate to different topics.
 
 ## Update Tracker
 
-For an overview of pending updates to the dtata view the Excel sheet [here](https://urbanorg.box.com/s/iepap8mftef38n0hwjg21qoy4xaiby1u). This sheet tracks upcoming data releases and subgroup/methodological updates and who they are assigned to. 
+For an overview of our planned updates for this upcoming round (version2025), see our tracker that is predictor/metric-specific [HERE](https://urbanorg.box.com/s/iepap8mftef38n0hwjg21qoy4xaiby1u). This file tracks upcoming data releases, subgroup/methodological updates, metric lead assignments, and prioritizes tasks we want for each metric. 
 
 ## Mobility Metric Update Checklist
 
