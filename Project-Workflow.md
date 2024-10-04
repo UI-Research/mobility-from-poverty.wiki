@@ -4,7 +4,7 @@ This page outlines a typical workflow for this repository.
 
 - **Metric lead:** The person who programs and does the data analysis for an update to the metrics. 
 - **Reviewer:** The person who reviews the work of the metric lead and is ultimately responsible for ensuring that only high-quality work makes it to the `main` branch. 
-- **Maintainer:** The person who manages the day-to-day processes on GitHub. This person could be the **reviewer**.
+- **Maintainer:** The person who manages the day-to-day processes on GitHub. This is **Maureen**, but could be the **reviewer**.
 
 ### Process
 
