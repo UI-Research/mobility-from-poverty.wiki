@@ -9,6 +9,8 @@ For an overview of our planned updates for this upcoming round (version2025), se
 
 ## Mobility Metric Update Checklist
 
+The checklist below outlines some of the key points every metric lead should finalize before completing a metric update. We encourage metric leads to follow this list as they work through their update. 
+
 *Setup*
 -   [ ] Metric lead has cloned the Version2025 repository into a folder accessible to them (we recommend the C: drive)
 -   [ ] Metric lead has read through their assigned issue and has a firm understanding of what the expectation is for this update
