@@ -17,12 +17,11 @@ For an overview of our planned updates for this upcoming round (version2025), se
 -   [ ] Metric lead has filled out the final data expectations from located in the functions folder of the repo and saved this form in the metrics data folder for all relevant final output files 
 -   [ ] Metric lead has read through the existing version of the program and has located and overviewed the existing output files  
 
-Program Documentation 
-
-•	The update program includes a description at the start with the date, the latest changes made and the author of the metric lead that made them
-•	If the program reads in raw data that is not available through an API, then the code includes a note on where this data is in Box (including the title of relevant files) 
-•	Each step taken in the calculation is clearly documented in the code using comments 
-•	The program is broken out into manageable steps and the code avoids using extensively long lines connected via pipes or pipe equivalents if not using R
+*Program Documentation* 
+-   [ ] The update program includes a description at the start with the date, the latest changes made and the author of the metric lead that made them
+-   [ ] If the program reads in raw data that is not available through an API, then the code includes a note on where this data is in Box (including the title of relevant files) 
+-   [ ] Each step taken in the calculation is clearly documented in the code using comments 
+-   [ ]The program is broken out into manageable steps and the code avoids using extensively long lines connected via pipes or pipe equivalents if not using R
 
 Quality Control
 
