@@ -17,7 +17,7 @@ The first three variables in every file (both overall and subgroups) should be y
 
 The overall county and place files contain every mobility metric for all available years. These files have exactly one row per county/place per year. As a metric lead, you should create an overall file for your metric all available geographies with a format the matches the tables below. Note that not all variables have confidence intervals (CIs) but we encourage adding them when possible. For those that do not have CIs, these columns are not required. 
 
-_Example data: County level  _
+_Example data: County level_
 
 year | state | county | Var1 | Var1_lb | Var1_ub | Var1_quality
 -- | -- | -- | -- | -- | -- | --
@@ -28,7 +28,7 @@ year | state | county | Var1 | Var1_lb | Var1_ub | Var1_quality
 
 There should be a row in the overall data files for every county in each available year. If created correctly, the final row count will equal the product of the number of counties and the number of years. For information on the number of counties you should have per year please consult the crosswalks section.  
 
-_Example data: Place level   _
+_Example data: Place level_
 
 year | state | place | Var1 | Var1_lb | Var1_ub | Var1_quality
 -- | -- | -- | -- | -- | -- | --
@@ -57,7 +57,7 @@ Mother’s education | <ul><li>Less than High School</li><li>GED/High School Deg
 
 The first five variables in every subgroup file should be **year, state, county/place, subgroup and subgroup type**. The tables below provide an example of the Tenure subgroup type.  
 
-_Example data: County level  _
+_Example data: County level_
 
 year | state | county | subgroup | subgroup_type | Var1 | Var1_lb | Var1_ub | Var1_quality
 -- | -- | -- | -- | -- | -- | -- | -- | --
@@ -83,7 +83,7 @@ Subgroup files should contain an all row that includes the metric value for the 
 
 Subgroup all values should be calculated using the same data that you are calculating all other subgroup values with. Note this will result in cases where the All result from the overall file differs from the All result from the subgroup file – which is expected if the input data are different.  
 
-## _Sorting _
+## _Sorting_
 
 All files should be sorted by year, state, and county/place, the first three variables in every file. Files at different geographic levels should be sorted by year and then in order by largest geographic level (i.e. state) to smallest geographic level (i.e. city).  
 
@@ -91,7 +91,7 @@ Subgroup files should be sorted by year, state, county/place, subgroup_type, and
 
   
 
-## _Missing Values  _
+## _Missing Values_
 
 If a metric is missing the value should be reported as a character NA value. If the metric value is NA the variables related to the metric quality (_quality and confidence intervals (_lb, _ub)) should always also be NA – there should never be a value reported for quality when the metric is missing or a value reported for the metric when quality is missing, these must always align. Geography and subgroup information should still be included when the metric is missing so it is clear what is missing.   
 
