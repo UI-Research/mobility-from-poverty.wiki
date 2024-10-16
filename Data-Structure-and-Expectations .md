@@ -1,3 +1,5 @@
+# Data Structure and Expectations
+
 The ultimate goal is to be able to seamlessly transition the separate metric datasets into a collection of main [combined datasets](https://datacatalog.urban.org/dataset/mobility-metrics-data-upward-mobility-framework) which take on the several file formats described below. The structure of these combined files determines the standards set for individual final metric datasets. 
 
 
@@ -11,10 +13,11 @@ The first three variables in every file (both overall and subgroups) should be y
 
 * place should the 5-digit census place FIPS. Intermediate files at the tract-level should include tract as the fourth variable.  
 
-_Overall_  
+## _Overall_
+
 The overall county and place files contain every mobility metric for all available years. These files have exactly one row per county/place per year. As a metric lead, you should create an overall file for your metric all available geographies with a format the matches the tables below. Note that not all variables have confidence intervals (CIs) but we encourage adding them when possible. For those that do not have CIs, these columns are not required. 
 
-Example data: County level  
+_Example data: County level  _
 
 year | state | county | Var1 | Var1_lb | Var1_ub | Var1_quality
 -- | -- | -- | -- | -- | -- | --
@@ -23,5 +26,33 @@ year | state | county | Var1 | Var1_lb | Var1_ub | Var1_quality
 2014 | 01 | 005 | v | v_lb | v_ub | v_quality
 2014 | 01 | 007 | v | v_lb | v_ub | v_quality
 
+There should be a row in the overall data files for every county in each available year. If created correctly, the final row count will equal the product of the number of counties and the number of years. For information on the number of counties you should have per year please consult the crosswalks section.  
 
-  
+_Example data: Place level   _
+
+year | state | place | Var1 | Var1_lb | Var1_ub | Var1_quality
+-- | -- | -- | -- | -- | -- | --
+2015 | 01 | 03076 | v | v_lb | v_ub | v_quality
+2015 | 01 | 07000 | v | v_lb | v_ub | v_quality
+2015 | 01 | 35896 | v | v_lb | v_ub | v_quality
+2015 | 01 | 37000 | v | v_lb | v_ub | v_quality
+
+There should be a row in the overall data files for every place in each available year. If created correctly, the final row count will equal the product of the number of places and the number of years. For information on the number of places you should have per year please consult the crosswalks section.  
+
+## _Subgroups_
+
+The subgroups files follow a similar structure to the overall file, but unlike the overall these data will have multiple observations per county per year due to the subgroup values (i.e. race/ethnicity, poverty status, etc.). There currently exists 9 different subgroup types and respective subgroup combined datasets. The table below lists these subgroups and their respective values. If you are updating a metric that includes on of these subgroups the values for the subgroups in your final data should match a selection of the values listed below. 
+
+Subgroup | Values
+-- | --
+Race-ethnicity | Black  Black, Non Hispanic  White  White, Non-Hispanic  Other Races and Ethnicities  Hispanic
+Race-share | Neighborhoods of color  White neighborhoods  Mixed neighborhoods
+Income | Economically Disadvantaged  Not Economically Disadvantaged  Less than $50,000  $50,000 or More  High-Poverty  Not High-Poverty
+Age | Under Age 45  Age 45 and Over  Age 10 to 14  Age 15 to 17
+Gender | Male  Female
+Tenure | Renter  Owner
+Disability | With Disability  Without Disability
+Industry | Goods Producing  Public Administration  Trade, Transit, Utilities  Information Services  Professional Services  Education and Health  Leisure and Other
+Mother’s education | Less than High School  GED/High School Degree  Some College  College Degree or Higher
+
+The first five variables in every subgroup file should be **year, state, county/place, subgroup and subgroup type**. The tables below provide an example of the Tenure subgroup type.  
