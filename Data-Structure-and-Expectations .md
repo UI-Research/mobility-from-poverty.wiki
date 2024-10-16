@@ -56,3 +56,43 @@ Industry | <ul><li>Goods Producing</li><li>Public Administration</li><li>Trade, 
 Mother’s education | <ul><li>Less than High School</li><li>GED/High School Degree</li><li>Some College</li><li>College Degree or Higher</li>
 
 The first five variables in every subgroup file should be **year, state, county/place, subgroup and subgroup type**. The tables below provide an example of the Tenure subgroup type.  
+
+_Example data: County level  _
+
+year | state | county | subgroup | subgroup_type | Var1 | Var1_lb | Var1_ub | Var1_quality
+-- | -- | -- | -- | -- | -- | -- | -- | --
+2014 | 01 | 001 | All | all | v | v_lb | v_ub | v_quality
+2014 | 01 | 001 | Renter | tenure | v | v_lb | v_ub | v_quality
+2014 | 01 | 001 | Owner | tenure | v | v_lb | v_ub | v_quality
+
+There should be a row in the subgroup data for every county in each available year for each subgroup. If created correctly, the final row count will equal the product of the number of counties, the number of years and the number of subgroup values in the subgroup_type (including All). For information on the number of counties you should have per year please consult the crosswalks section.   
+
+_Example data: Place level_   
+
+year | state | place | subgroup | subgroup_type | Var1 | Var1_lb | Var1_ub | Var1_quality
+-- | -- | -- | -- | -- | -- | -- | -- | --
+2015 | 01 | 03076 | All | all | v | v_lb | v_ub | v_quality
+2015 | 01 | 03076 | Renter | tenure | v | v_lb | v_ub | v_quality
+2015 | 01 | 03076 | Owner | tenure | v | v_lb | v_ub | v_quality
+
+There should be a row in the subgroup data for every place in each available year for each subgroup. If created correctly, the final row count will equal the product of the number of places, the number of years and the number of subgroup values in the subgroup_type (including All). For information on the number of places you should have per year please consult the crosswalks section.  
+
+### _Subgroup “All” Values_  
+
+Subgroup files should contain an all row that includes the metric value for the overall population. This value should be represented with a capital a “All” under the subgroup variable and a lower case a “all” under the subgroup_type variable.   
+
+Subgroup all values should be calculated using the same data that you are calculating all other subgroup values with. Note this will result in cases where the All result from the overall file differs from the All result from the subgroup file – which is expected if the input data are different.  
+
+## _Sorting _
+
+All files should be sorted by year, state, and county/place, the first three variables in every file. Files at different geographic levels should be sorted by year and then in order by largest geographic level (i.e. state) to smallest geographic level (i.e. city).  
+
+Subgroup files should be sorted by year, state, county/place, subgroup_type, and subgroup. All sorting should be alphanumeric. Importantly, the race/ethnicity groups should be sorted alphabetically so that "Black, Non-Hispanic" appears first and "White, Non-Hispanic" appears last.  
+
+  
+
+## _Missing Values  _
+
+If a metric is missing the value should be reported as a character NA value. If the metric value is NA the variables related to the metric quality (_quality and confidence intervals (_lb, _ub)) should always also be NA – there should never be a value reported for quality when the metric is missing or a value reported for the metric when quality is missing, these must always align. Geography and subgroup information should still be included when the metric is missing so it is clear what is missing.   
+
+  
