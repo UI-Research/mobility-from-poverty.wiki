@@ -45,7 +45,7 @@ The subgroups files follow a similar structure to the overall file, but unlike t
 
 Subgroup | Values
 -- | --
-Race-ethnicity | Black  Black, Non Hispanic  White  White, Non-Hispanic  Other Races and Ethnicities  Hispanic
+Race-ethnicity | * Black  * Black, Non Hispanic  * White  * White, Non-Hispanic *  Other Races and Ethnicities  * Hispanic
 Race-share | Neighborhoods of color  White neighborhoods  Mixed neighborhoods
 Income | Economically Disadvantaged  Not Economically Disadvantaged  Less than $50,000  $50,000 or More  High-Poverty  Not High-Poverty
 Age | Under Age 45  Age 45 and Over  Age 10 to 14  Age 15 to 17
