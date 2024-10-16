@@ -46,13 +46,13 @@ The subgroups files follow a similar structure to the overall file, but unlike t
 Subgroup | Values
 -- | --
 Race-ethnicity | <ul><li>Black</li><li>Black, Non Hispanic</li><li>White</li><li>White, Non-Hispanic</li><li>Other Races and Ethnicities</li><li>Hispanic</li></ul>
-Race-share | Neighborhoods of color  White neighborhoods  Mixed neighborhoods
-Income | Economically Disadvantaged  Not Economically Disadvantaged  Less than $50,000  $50,000 or More  High-Poverty  Not High-Poverty
-Age | Under Age 45  Age 45 and Over  Age 10 to 14  Age 15 to 17
-Gender | Male  Female
-Tenure | Renter  Owner
-Disability | With Disability  Without Disability
-Industry | Goods Producing  Public Administration  Trade, Transit, Utilities  Information Services  Professional Services  Education and Health  Leisure and Other
-Mother’s education | Less than High School  GED/High School Degree  Some College  College Degree or Higher
+Race-share | <ul><li>Neighborhoods of color </li><li>White neighborhoods</li><li>Mixed neighborhoods</li>
+Income | <ul><li>Economically Disadvantaged</li><li>Not Economically Disadvantaged</li><li>Less than $50,000</li><li>$50,000 or More</li><li>High-Poverty</li><li>Not High-Poverty</li>
+Age | <ul><li>Under Age 45</li><li>Age 45 and Over</li><li>Age 10 to 14</li><li>Age 15 to 17</li>
+Gender | <ul><li>Male</li><li>Female</li>
+Tenure | <ul><li>Renter</li><li>Owner</li>
+Disability | <ul><li>With Disability</li><li>Without Disability</li>
+Industry | <ul><li>Goods Producing</li><li>Public Administration</li><li>Trade, Transit, Utilities</li><li>Information Services</li><li>Professional Services</li><li>Education and Health</li><li>Leisure and Other</li>
+Mother’s education | <ul><li>Less than High School</li><li>GED/High School Degree</li><li>Some College</li><li>College Degree or Higher</li>
 
 The first five variables in every subgroup file should be **year, state, county/place, subgroup and subgroup type**. The tables below provide an example of the Tenure subgroup type.  
