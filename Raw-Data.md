@@ -44,4 +44,4 @@ Import all the files (and/or combine into one file) with only the relevant varia
 
 FOR COUNTIES - import the raw data files
 
-Unlike for Places and Tracts, the CNT website allows you to download raw data for all counties at once so we just import the all-county file for the two available years; 2015 and 2019`
+Unlike for Places and Tracts, the CNT website allows you to download raw data for all counties at once so we just import the all-county file for the two available years; 2015 and 2019'
