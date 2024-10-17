@@ -1,6 +1,6 @@
 When possible, all years that are available for a given metric should be generated from the same version of code to ensure that the results are comparable over time. However, there will be cases where this is not possible because methods or data change over time. Additionally, the update described in the _issues_ is always the priority. If the time required to reproduce all historical years gets in the way of the assigned update, finalizing the update should take priority.  
  
-## _Existing Files with prior years _
+## _Existing Files with prior years_
 
 Metric leads should never delete files containing old years of data. However, writing over files to include new years of data is permissible. All metrics will have pre-existing CSV output from the prior rounds. For final files that have multiple years of data, metric leads are encouraged to combine different years into as few individual output files as possible. If not constrained by the intensiveness of a program or size of data, we ask that metric leads create new files that have the entire time series of data.  
 
