@@ -1,1 +1,0 @@
-Head bacck to the main repo: https://github.com/UI-Research/mobility-from-poverty/tree/main
