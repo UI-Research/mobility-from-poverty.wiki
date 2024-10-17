@@ -28,21 +28,20 @@ To make the code easy to run, you should have a data read argument that uses the
 
 Example text from that code: 
 
-`Read data  `
+`Read data  
 
-`The data from HUD cannot be easily read directly into this program.  `
+The data from HUD cannot be easily read directly into this program. 
 
-`Before running, please download the files below from the following [Box folder](https://urbanorg.app.box.com/folder/250262697073) into the repository folder  `
+Before running, please download the files below from the following [Box folder](https://urbanorg.app.box.com/folder/250262697073) into the repository folder  
 
-``"mobility-from-poverty\06_neighborhoods\Transportation\data"` `
-   
-`-   htaindex2015_data_counties.csv  `
+"mobility-from-poverty\06_neighborhoods\Transportation\data"
 
-`-   htaindex2019_data_counties.csv  `
+-   htaindex2015_data_counties.csv  
+
+-   htaindex2019_data_counties.csv  
  
-`Import all the files (and/or combine into one file) with only the relevant variables and years `
+Import all the files (and/or combine into one file) with only the relevant variables and years
 
-`FOR COUNTIES - import the raw data files `
+FOR COUNTIES - import the raw data files
 
-`Unlike for Places and Tracts, the CNT website allows you to download raw data for all counties at once so we just import the all-county file for the two available years; 2015 and 2019`
-
+Unlike for Places and Tracts, the CNT website allows you to download raw data for all counties at once so we just import the all-county file for the two available years; 2015 and 2019`
