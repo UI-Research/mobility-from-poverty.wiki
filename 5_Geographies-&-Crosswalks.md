@@ -8,13 +8,13 @@ _Counties over time_
 
 year | counties | dropped | new
 -- | -- | -- | --
-2015 | 3134 | 0 | 0
-2016 | 3134 | 0 | 0
-2017 | 3134 | 0 | 0
-2018 | 3134 | 0 | 0
-2019 | 3134 | 0 | 0
-2020 | 3135 | 1 | 2
-2021 | 3135 | 0 | 0
+2015 | 3142 | 0 | 0
+2016 | 3142 | 0 | 0
+2017 | 3142 | 0 | 0
+2018 | 3142 | 0 | 0
+2019 | 3142 | 0 | 0
+2020 | 3143 | 1 | 2
+2021 | 3143 | 0 | 0
 2022 | 3144 | 0 | 9
 2023 | 3144 | 0 | 0
 
@@ -49,8 +49,8 @@ Note that crosswalks for PUMAs include geographic allocation scores which are us
 
 ## _Connecticut_ 
 
-The Census Bureau used to release data based on Connecticut’s eight counties, but starting in 2023, it switched to reporting data for the nine planning regions, following a 2019 request from the state’s Office of Planning and Management. Since new data products will include planning regions, we should make sure to use them instead of the historical counties moving forward. 
+The Census Bureau used to release data based on Connecticut’s eight counties, but this shifted, and nine planning regions show as of 2022, following a 2019 request from the state’s Office of Planning and Management. Since new data products will include planning regions, we should do our best to use them instead of the historical counties as of 2022, and retain the 8 counties for 2014-2021. 
 
-For data prior to 2023 when the counties were made available, we will show no county-level results for Connecticut because these geographies are no longer relevant and would not be consistent with the planning regions. The geographic crosswalks provided in the main repository reflect this but please check that your final files do not include the old Connecticut counties. 
+The geographic crosswalks provided in the main repository reflect this but please check that your final files reflect this. 
 
  
