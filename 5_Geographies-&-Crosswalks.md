@@ -44,6 +44,8 @@ Crosswalks to counties and places are available in the `geographic-crosswalks/da
 | PUMA | County | `crosswalk-puma-to-county.csv` | For 2022 ACS and onward we use a crosswalk going from 2020 PUMA to 2020 County. For pre-2022 ACS data, we use a crosswalk from 2012 PUMA to 2014 county. 
 | Tract | County | `tract-county-crosswalk_2018.csv`, `tract-county-crosswalk_2022.csv` 
 | Tract | Place | `tract_place_crosswalk_2018.csv` 
+| Other | County | 'county-populations.csv' | For other non-ACS-based data sources, use this to have a matching set of counties as the master list
+| Other | City | 'place-populations.csv' | For other non-ACS-based data sources, use this to have a matching set of cities as the master list
 
 Note that crosswalks for PUMAs include geographic allocation scores which are used for determining quality (see the Data Quality and Confidence Intervals page).  
 
