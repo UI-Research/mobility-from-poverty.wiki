@@ -7,6 +7,20 @@ See the menu to the right to navigate to different topics.
 
 For an overview of our planned updates for this upcoming round (version2025), see our tracker that is predictor/metric-specific [HERE](https://urbanorg.box.com/s/iepap8mftef38n0hwjg21qoy4xaiby1u). This file tracks upcoming data releases, subgroup/methodological updates, metric lead assignments, and prioritizes tasks we want for each metric. 
 
+## 2025 Metric Update Milestones
+
+TASK Milestones | DEADLINE
+-- | --
+New branch created that is titled to match the corresponding issue | Mid/late-Oct
+“Final data expectations form” started (admin will fill in and confirm with metric leads) | Late-Oct
+If programming in R: R Quarto document created and labeled appropriately at top (should include metric reviewer name, date and note on purpose of update  If programming in STATA or SAS: Do file or SAS program file created with notation at the top with authors name, date and a note explaining purpose of update | Early-Nov
+Program updates started for all assigned metrics - new code written (any new code). If bringing in new or updated data: Code is written and executed that reads data from an API. If API is not available then raw data is downloaded to the 2025 data box file in a folder with the metric name. | Mid - Nov
+Initial Pull Request (set to draft) of all assigned metrics is created with requests for specific review from technical reviewer (if needed) | Mid-Dec
+Your code is completed and you outputted all your final metrics data files (e.g., county file, subgroups, city file, all years, etc.). | Early/mid- Jan
+Run “Final data expectations” function test | Mid-Feb
+All tasks in the Git Issue template checklist are completed and “final data expectations” test passed. Completed metric update is committed and review requested via the previously opened PR | End - Feb
+Final Pull request approved and merged into version2025 | End - Feb
+
 ## Mobility Metric Update Checklist
 
 The checklist below outlines some of the key points every metric lead should finalize before completing a metric update. We encourage metric leads to follow this list as they work through their update. 
