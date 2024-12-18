@@ -4,6 +4,9 @@ This section tracks updates and notes documenting decision making on UMI metrics
 
  ![image](https://github.com/user-attachments/assets/e13088df-6c31-4a5a-8270-e9aadffccfaf)
 
+
+12/18/24: The instructions for saving and filling out the final file evaluation forms has been updated on the Wiki to add clarity. We encourage metric leads to read through the updated version.
+
 12/9/24: Milestones for metric leads and the dates associated with those milestones have been added to the front page of the Wiki. Metric leads should evaluate their progress relative to key milestones listed and reach out to the data admin team if they feel that they will not be able to reach each milestone by the date-range provided. 
 
 11/11/24: We have amended our requirements on the final file evaluation forms and tests in several ways. 
