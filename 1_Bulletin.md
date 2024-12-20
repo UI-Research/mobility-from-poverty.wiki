@@ -4,6 +4,8 @@ This section tracks updates and notes documenting decision making on UMI metrics
 
  ![image](https://github.com/user-attachments/assets/e13088df-6c31-4a5a-8270-e9aadffccfaf)
 
+12/20/24: There is now a template for Metric Update pull requests that prompt metric leads on what detail to include in their PRs. You will see an option to select this template when create a PR. When submitting a metric update please select this template and fill in the prompted details. 
+
 12/19/24: For metric leads that have crosswalks specific to their metric, please save it in your metric folder and include it in your pull request. We want these files to be accesible to reviewers and future metric leads.
 
 12/18/24: The instructions for saving and filling out the final file evaluation forms has been updated on the Wiki to add clarity. We encourage metric leads to read through the updated version.
