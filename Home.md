@@ -29,7 +29,7 @@ The checklist below outlines some of the key points every metric lead should fin
 -   [ ] Metric lead has cloned the Version2025 repository into a folder accessible to them (we recommend the C: drive)
 -   [ ] Metric lead has read through their assigned issue and has a firm understanding of what the expectation is for this update
 -   [ ] Metric lead has checked out a new branch from the Version2025 repo that is named after the relevant issue, i.e. iss###
--   [ ] Metric lead has filled out the final data expectations from located in the functions folder of the repo and saved this form in the metrics data folder for all relevant final output files  
+-   [ ] Metric lead has filled out the Final evaluation form and saved it here: https://github.com/UI-Research/mobility-from-poverty/tree/version2025/10a_final-evaluation. 
 -   [ ] Metric lead has read through the existing version of the program and has located and overviewed the existing output files 
 
 *Program Documentation* 
