@@ -12,7 +12,7 @@ This form includes a series of questions about the metric that ask for informati
 
 After reviewing the drafted form in the box folder, you should download the CSV from box and save the file in the mobility-from-poverty repository folder where you save your final data files on your iss### branch.
 
-For example, the evaluation form [evaluation_form_transit_trips_overall_county.csv](https://urbanorg.box.com/s/qkglwdaq9v3dg6uenptfwfmltpjscil9) (currently saved on Box), would be saved in what will be "https://github.com/UI-Research/mobility-from-poverty/tree/iss417/06_neighborhoods/Transportation/final". The most important part is that it is clear what data the form corresponds to so future metric leads can easily find it to read into the final expectations test.
+For example, the evaluation form [evaluation_form_transit_trips_overall_county.csv](https://urbanorg.box.com/s/qkglwdaq9v3dg6uenptfwfmltpjscil9) (currently saved on Box), would be saved in what will be "https://github.com/UI-Research/mobility-from-poverty/tree/version2025/10a_final-evaluation". The most important part is that it is clear what data the form corresponds to so future metric leads can easily find it to read into the final expectations test.
 
 ## Evaluation Function
 
