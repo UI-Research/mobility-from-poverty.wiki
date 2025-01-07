@@ -5,7 +5,7 @@ Expectations around what should be in the final data for a metric are set prior 
  
 This form includes a series of questions about the metric that ask for information on the variable title(s), the expected years, whether the metric includes confidence intervals and/or a quality variable, what subgroup types are included, and finally what the expected subgroup values are. The information supplied in this form will be pulled and tested by the final data expectation function to confirm that these expectations match what is written out in the final data. A form is required to be filled out for the overall file and each subgroup file.  
 
-**Note that the Final File Expectations Form was drafted based on what we thought might happen**, and we intend that you will tweak it based on what actually happened. Please give it a review before you believe you're ready to generate your final output file.
+**Note that the Final File Expectations Form was drafted based on what we thought might happen, and we intend that you will tweak it based on what actually happened. Please give it a review before you believe you're ready to generate your final output file.**
 
 
 ## _Saving the Form_  
