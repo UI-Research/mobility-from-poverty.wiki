@@ -4,7 +4,7 @@ This section tracks updates and notes documenting decision making on UMI metrics
 
  ![image](https://github.com/user-attachments/assets/e13088df-6c31-4a5a-8270-e9aadffccfaf)
 
-01/24/25: **Mering in changes from Version2025**
+01/24/25: **Merging in changes from Version2025**
 
 The data team has made changes to several files that we are asking metric leads to pull into their local branches. To pull in changes from Version2025 into your local metric branch, please follow this guidance:
 
