@@ -8,7 +8,7 @@ This section tracks updates and notes documenting decision making on UMI metrics
 
 The data team has made changes to several files that we are asking metric leads to pull into their local branches. To pull in changes from Version2025 into your local metric branch, please follow this guidance:
 
-1. First commit all changes on your local metric branch. To confirm you have committed all changes, check out to your metric branch and enter ‘git status` in the console. If any of the files that you intend to push in your update are highlighted by the console in red, you need to add and commit these files.
+1. First commit all changes on your local metric branch. To confirm you have committed all changes, check out to your metric branch and enter `git status` in the console. If any of the files that you intend to push in your update are highlighted by the console in red, you need to add and commit these files with `git commit -m {commit message}`.
 2. After confirming your updates are committed, while still checked out to your metric branch enter `git pull origin version2025` into the console.
 3. This will likely trigger a prompt in Git (see image below). Type in `:wq` and hit enter (write and quit). The Version2025 updates should be pulled in.
 
