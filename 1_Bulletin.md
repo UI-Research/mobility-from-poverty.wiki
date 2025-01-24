@@ -4,6 +4,20 @@ This section tracks updates and notes documenting decision making on UMI metrics
 
  ![image](https://github.com/user-attachments/assets/e13088df-6c31-4a5a-8270-e9aadffccfaf)
 
+01/24/25: **Mering in changes from Version2025**
+
+The data team has made changes to several files that we are asking metric leads to pull into their local branches. To pull in changes from Version2025 into your local metric branch, please follow this guidance:
+
+1. First commit all changes on your local metric branch. To confirm you have committed all changes, check out to your metric branch and enter ‘git status` in the console. If any of the files that you intend to push in your update are highlighted by the console in red, you need to add and commit these files.
+2. After confirming your updates are committed, while still checked out to your metric branch enter `git pull origin version2025` into the console.
+3. This will likely trigger a prompt in Git (see image below). Type in `:wq` and hit enter (write and quit). The Version2025 updates should be pulled in.
+
+![image](https://github.com/user-attachments/assets/137ffb41-8dc1-49d3-8471-0fda1226eac7)
+
+4. If you receive message after `git pull origin version2025` saying that there is a merge conflict, please reach out to JP Walsh for help on the resolution.
+5. For those that have already submitted PRs, after pulling in the updates from Version2025 you will need to re-run your program before finalizing the metric. If your metric is already complete, **please flag it for the data team.**
+
+
 01/07/25: Please save the Final Evaluation Forms here: https://github.com/UI-Research/mobility-from-poverty/tree/version2025/10a_final-evaluation. We've made this change so that these forms will be more easily accessible for reviewers and future updates.
 
 12/20/24: There is now a template for Metric Update pull requests that prompt metric leads on what detail to include in their PRs. You will see an option to select this template when create a PR. When submitting a metric update please select this template and fill in the prompted details. 
