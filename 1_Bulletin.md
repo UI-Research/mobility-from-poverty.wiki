@@ -4,6 +4,13 @@ This section tracks updates and notes documenting decision making on UMI metrics
 
  ![image](https://github.com/user-attachments/assets/e13088df-6c31-4a5a-8270-e9aadffccfaf)
 
+02/3/25: **Updated guidance on final evaluation forms**
+
+The data team has updated the Wiki section on final data evaluation forms to provide more clear guidance on expectations for metric leads and resolve inconsistencies. The updated guidance provides clarity on:
+1. The number of evaluation forms we expect metric leads to fill out
+2. The information that should be provided in forms
+3. Where forms should be saved 
+
 01/24/25: **Merging in changes from Version2025**
 
 The data team has made changes to several files that we are asking metric leads to pull into their local branches. To pull in changes from Version2025 into your local metric branch, please follow this guidance:
