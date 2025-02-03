@@ -1,14 +1,15 @@
 # Overview
 
-Expectations around what should be in the final data for a metric are set prior to finalizing a metric update and documented in the Final Data Evaluation form. This form is a CSV template that was created by the UMF Data Team and should be filled out and reviewed by the Metric Lead for each final data file created during an update. The template form and county-level example forms filled in for each metric are accessible in the following  [box folder](https://urbanorg.box.com/s/sg4w6h58fh024cuac6h88bjzhnt8cbxn).
+Expectations around what should be in the final data for a metric are set prior to finishing a metric update and documented in the Final Data Evaluation form. This form is a CSV template that was created by the UMF Data Team and should be filled out and reviewed by the Metric Lead for each final data file created during an update. The template form and county-level example forms filled in for each metric are accessible in the following  [box folder](https://urbanorg.box.com/s/sg4w6h58fh024cuac6h88bjzhnt8cbxn).
  
-The form includes a series of questions about the metric that ask for information on the variable title(s), the expected years, whether the metric includes confidence intervals and/or a quality variable, what subgroup types are included, and finally what the expected subgroup values are. The information supplied in this form will be pulled and tested by the “final data expectation function” to confirm that these expectations match what is written out in the final data. 
+The form includes a series of questions about the metric that ask for information on what will be in final files created by metric leads. The information supplied in this form will be pulled and tested by the “final data expectation function” to confirm that these expectations match what is written out in the final data. A form is required to be filled out for the overall file and each subgroup file, at each geographic level of data update. The information in the form should match the file you are producing in your latest output, not all existing data for the metric.
 
-A form is required to be filled out for the overall file and each subgroup file, at each geographic level of data update. For example, if a metric was updated for county and place level both and also has subgroup-level data then there would be four Final Data Evaluation forms created by the Metric Lead corresponding to overall county, overall place, subgroup county, and subgroup place.
+
+_The sections below describe how many evaluation forms metric leads are expected to fill out, what information should be in each form and where forms should be saved._
 
 **Creating Evaluation Forms**
 
-Metric leads should fill out and save (in the appropriate folder – see saving files below) final evaluation forms for every final data file they produce during the update. Metric leads should create these forms using the template provided by the data team but will need to update the fields filled out. There should be an evaluation form for each of the following:
+Metric leads should fill out and save (in the appropriate folder – _see saving files below_) final evaluation forms **for each final data file they produce** during the update. Metric leads should create these forms using the template provided by the data team but will need to update the fields filled out. There should be an evaluation form for each of the following:
 
 * Overall
 > * County
