@@ -37,7 +37,7 @@ _Subgroup value:_ Excepted subgroup values (i.e. Non-Hispanic white). These will
 
 **Saving the form**
 
-After downloading the template evaluation form from the box folder, you fill out the CSV with information for your metric from box and save the file in the mobility-from-poverty repository folder “10a_final-evalution” on your iss### branch.
+After downloading the template evaluation form from the box folder, you fill out the CSV with information for your metric from box and save the file in the mobility-from-poverty repository folder “10a_final-evalution” on your iss### branch. Metric leads should save evaluation files while checked out to the branch for the relevant metric and include it as part of their PR. If you do not see the folder see the 1/24/25 bulletin post on merging changes from Version2025.
 
 For example, the evaluation form [evaluation_form_transit_trips_overall_county.csv](https://urbanorg.box.com/s/qkglwdaq9v3dg6uenptfwfmltpjscil9) (currently saved on Box), would be saved in what will be "https://github.com/UI-Research/mobility-from-poverty/tree/version2025/10a_final-evaluation". The most important part is that it is clear what data the form corresponds to so future metric leads can easily find it to read into the final expectations test.
 
