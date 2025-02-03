@@ -1,16 +1,41 @@
 # Overview
 
-Expectations around what should be in the final data for a metric are set prior to submitting a metric update and documented in the Final Data Evaluation form. This form is a CSV document that will be completed by the data team and should be reviewed by the metric lead and approved by the maintainer near the start of the update process. These forms are accesible in the following [box folder](https://urbanorg.box.com/s/sg4w6h58fh024cuac6h88bjzhnt8cbxn).
-
+Expectations around what should be in the final data for a metric are set prior to finalizing a metric update and documented in the Final Data Evaluation form. This form is a CSV template that was created by the UMF Data Team and should be filled out and reviewed by the Metric Lead for each final data file created during an update. The template form and county-level example forms filled in for each metric are accessible in the following  [box folder](https://urbanorg.box.com/s/sg4w6h58fh024cuac6h88bjzhnt8cbxn).
  
-This form includes a series of questions about the metric that ask for information on the variable title(s), the expected years, whether the metric includes confidence intervals and/or a quality variable, what subgroup types are included, and finally what the expected subgroup values are. The information supplied in this form will be pulled and tested by the final data expectation function to confirm that these expectations match what is written out in the final data. A form is required to be filled out for the overall file and each subgroup file.  
+The form includes a series of questions about the metric that ask for information on the variable title(s), the expected years, whether the metric includes confidence intervals and/or a quality variable, what subgroup types are included, and finally what the expected subgroup values are. The information supplied in this form will be pulled and tested by the “final data expectation function” to confirm that these expectations match what is written out in the final data. 
 
-**Note that the Final File Expectations Form was drafted based on what we thought might happen, and we intend that you will tweak it based on what actually happened. Please give it a review before you believe you're ready to generate your final output file.**
+A form is required to be filled out for the overall file and each subgroup file, at each geographic level of data update. For example, if a metric was updated for county and place level both and also has subgroup-level data then there would be four Final Data Evaluation forms created by the Metric Lead corresponding to overall county, overall place, subgroup county, and subgroup place.
 
+**Creating Evaluation Forms**
 
-## _Saving the Form_  
+Metric leads should fill out and save (in the appropriate folder – see saving files below) final evaluation forms for every final data file they produce during the update. Metric leads should create these forms using the template provided by the data team but will need to update the fields filled out. There should be an evaluation form for each of the following:
+-	Overall
+o	County
+o	Place 
+-	Each subgroup
+o	County
+o	Place
 
-After reviewing the drafted form in the box folder, you should download the CSV from box and save the file in the mobility-from-poverty repository folder where you save your final data files on your iss### branch.
+Subgroups will need to have their own individual evaluation forms and tests. The forms were built to look at individual subgroups (i.e. race-ethnicity). If your final data reads out subgroups in a combined file, please subset the data in your program before running the evaluation tests. We suggest taking this step as a separate section in your program prior to writing out the CSV.
+If your program is designed to output each year separately, you can test just the most recent year of output data. 
+ 
+**Filling Out the Form**
+
+Note that the Final File Expectations Form were drafted only for the county level overall data and based on what we thought might happen, and we intend that you will tweak to accurately reflect your final data. Please give it a review before you believe you're ready to generate your final output file.
+Metric leads should fill in information to meet their expectations for the data they are outputting and name (or rename) the CSV file accordingly. The information in the form should match the file you are producing in your latest output, not all existing data for the metric.
+
+_Metric name:_ Title of the metric in your output data. If your metric includes multiple variables please includes all of them in your form and fill out all subsequent information for each.
+
+_Years:_ Enter the years that your update is producing. If your update re-runs historical years these must be included.
+Confidence intervals and data quality variables: Enter yes or no if your data has these variables
+
+_Subgroup type:_ One subgroup per-form. Enter the name of the subgroup (i.e. race-ethnicity).
+
+_Subgroup value:_ Excepted subgroup values (i.e. Non-Hispanic white). These will need to match the data exactly.
+
+**Saving the form**
+
+After downloading the template evaluation form from the box folder, you fill out the CSV with information for your metric from box and save the file in the mobility-from-poverty repository folder “10a_final-evalution” on your iss### branch.
 
 For example, the evaluation form [evaluation_form_transit_trips_overall_county.csv](https://urbanorg.box.com/s/qkglwdaq9v3dg6uenptfwfmltpjscil9) (currently saved on Box), would be saved in what will be "https://github.com/UI-Research/mobility-from-poverty/tree/version2025/10a_final-evaluation". The most important part is that it is clear what data the form corresponds to so future metric leads can easily find it to read into the final expectations test.
 
