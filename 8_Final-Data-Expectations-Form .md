@@ -9,12 +9,13 @@ A form is required to be filled out for the overall file and each subgroup file,
 **Creating Evaluation Forms**
 
 Metric leads should fill out and save (in the appropriate folder – see saving files below) final evaluation forms for every final data file they produce during the update. Metric leads should create these forms using the template provided by the data team but will need to update the fields filled out. There should be an evaluation form for each of the following:
--	Overall
-o	County
-o	Place 
--	Each subgroup
-o	County
-o	Place
+
+* Overall
+> * County
+> * Place 
+* Each subgroup
+> * County
+> * Place
 
 Subgroups will need to have their own individual evaluation forms and tests. The forms were built to look at individual subgroups (i.e. race-ethnicity). If your final data reads out subgroups in a combined file, please subset the data in your program before running the evaluation tests. We suggest taking this step as a separate section in your program prior to writing out the CSV.
 If your program is designed to output each year separately, you can test just the most recent year of output data. 
