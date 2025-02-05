@@ -4,6 +4,10 @@ This section tracks updates and notes documenting decision making on UMI metrics
 
  ![image](https://github.com/user-attachments/assets/e13088df-6c31-4a5a-8270-e9aadffccfaf)
 
+02/5/25: **Evaluation function for STATA users**
+
+We have added a STATA version of the [final evaluation function](https://github.com/UI-Research/mobility-from-poverty/blob/version2025/functions/testing/evaluate_final_data.do). For metric leads using STATA, please pull in this file from Version2025 into your metric branch in order to run the evaluation.
+
 02/3/25: **Updated guidance on final evaluation forms**
 
 The data team has updated the Wiki section on final data evaluation forms to provide more clear guidance on expectations for metric leads and resolve inconsistencies. The updated guidance provides clarity on:
