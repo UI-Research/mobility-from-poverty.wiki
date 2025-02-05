@@ -42,7 +42,7 @@ Every metric update is required to successfully pass a final data evaluation fun
 
 The function tests a series of baseline requirements for how the final data should be written out (see data expectations in this Wiki). It also looks at information from the final_data_expectations form which is filled out by a metric lead at the start of an update and must be approved by their technical reviewer (see final data expectations form). 
 
-The function itself lives in the "functions/testing" file in the repository and is a R script title "evaluate_final_data.R". The template for the final data expectation evaluation form is also in the "functions/testing" as a CSV document titled "final_data_evaluation_form.csv".  
+The function itself lives in the "functions/testing" file in the repository and is available both as an R script titled "evaluate_final_data.R" and a STATA do file titled "evaluate_final_data.do". The template for the final data expectation evaluation form is also in the "functions/testing" as a CSV document titled "final_data_evaluation_form.csv".  
   
 For an example of using this function and filling out the data expectations form please see functions/testing/Final Data Evaluation Text Example.html. This file walks through a real example using the housing accessibility and affordability metric.   
   
