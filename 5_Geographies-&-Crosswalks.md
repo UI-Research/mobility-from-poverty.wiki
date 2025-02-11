@@ -43,7 +43,7 @@ Crosswalks to counties and places are available in the `geographic-crosswalks/da
 | PUMA | Place | `crosswalk-puma-to-place.csv` | For 2022 ACS and onward we use a crosswalk going from 2020 PUMA to 2020 Place. For pre-2022 ACS data, we use a crosswalk from 2012 PUMA to 2014 Place. 
 | PUMA | County | `crosswalk-puma-to-county.csv` | For 2022 ACS and onward we use a crosswalk going from 2020 PUMA to 2020 County. For pre-2022 ACS data, we use a crosswalk from 2012 PUMA to 2014 county. 
 | Tract | County | `tract-county-crosswalk_2018.csv`, `tract-county-crosswalk_2022.csv` 
-| Tract | Place | `geocorr2022_tract_to_place.csv`, `geocorr2018_tract_to_place.csv (2010 tracts to 2010 places)`, `geocorr2018_2010tract_to_2014place.csv`
+| Tract | Place | `geocorr2022_tract_to_place.csv`, `geocorr2018_tract_to_place.csv`, `geocorr2018_2010tract_to_2014place.csv` | The `geocorr2018_tract_to_place.csv` file includes only 2010 places which pre-dates three places included on the UMI dashboard
 | Other | County | 'county-populations.csv' | For other non-ACS-based data sources, use this to have a matching set of counties as the master list
 | Other | City | 'place-populations.csv' | For other non-ACS-based data sources, use this to have a matching set of cities as the master list
 
