@@ -55,25 +55,25 @@ Disability | <ul><li>With Disability</li><li>Without Disability</li>
 Industry | <ul><li>Goods Producing</li><li>Public Administration</li><li>Trade, Transit, Utilities</li><li>Information Services</li><li>Professional Services</li><li>Education and Health</li><li>Leisure and Other</li>
 Mother’s education | <ul><li>Less than High School</li><li>GED/High School Degree</li><li>Some College</li><li>College Degree or Higher</li>
 
-The first five variables in every subgroup file should be **year, state, county/place, subgroup and subgroup type**. The tables below provide an example of the Tenure subgroup type.  
+The first five variables in every subgroup file should be **year, state, county/place, subgroup type and subgroup**. The tables below provide an example of the Tenure subgroup type.  
 
 _Example data: County level_
 
-year | state | county | subgroup | subgroup_type | Var1 | Var1_lb | Var1_ub | Var1_quality
+year | state | county | subgroup_type | subgroup | Var1 | Var1_lb | Var1_ub | Var1_quality
 -- | -- | -- | -- | -- | -- | -- | -- | --
-2014 | 01 | 001 | All | all | v | v_lb | v_ub | v_quality
-2014 | 01 | 001 | Renter | tenure | v | v_lb | v_ub | v_quality
-2014 | 01 | 001 | Owner | tenure | v | v_lb | v_ub | v_quality
+2014 | 01 | 001 | all | All | v | v_lb | v_ub | v_quality
+2014 | 01 | 001 | tenure | Renter| v | v_lb | v_ub | v_quality
+2014 | 01 | 001 | tenure | Owner | v | v_lb | v_ub | v_quality
 
 There should be a row in the subgroup data for every county in each available year for each subgroup. If created correctly, the final row count will equal the product of the number of counties, the number of years and the number of subgroup values in the subgroup_type (including All). For information on the number of counties you should have per year please consult the crosswalks section.   
 
 _Example data: Place level_   
 
-year | state | place | subgroup | subgroup_type | Var1 | Var1_lb | Var1_ub | Var1_quality
+year | state | place | subgroup_type | subgroup | Var1 | Var1_lb | Var1_ub | Var1_quality
 -- | -- | -- | -- | -- | -- | -- | -- | --
-2015 | 01 | 03076 | All | all | v | v_lb | v_ub | v_quality
-2015 | 01 | 03076 | Renter | tenure | v | v_lb | v_ub | v_quality
-2015 | 01 | 03076 | Owner | tenure | v | v_lb | v_ub | v_quality
+2015 | 01 | 03076 | all | All | v | v_lb | v_ub | v_quality
+2015 | 01 | 03076 | tenure | Renter| v | v_lb | v_ub | v_quality
+2015 | 01 | 03076 | tenure | Owner | v | v_lb | v_ub | v_quality
 
 There should be a row in the subgroup data for every place in each available year for each subgroup. If created correctly, the final row count will equal the product of the number of places, the number of years and the number of subgroup values in the subgroup_type (including All). For information on the number of places you should have per year please consult the crosswalks section.  
 
